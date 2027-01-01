@@ -25,3 +25,32 @@ RPG ninja em desenvolvimento: exploração, diálogo, combate tático e progress
 O jogo é gratuito. Se quiser contribuir voluntariamente para ajudar a custear dois meses de Claude Max e acelerar o desenvolvimento, conheça a [vaquinha do projeto](https://www.vakinha.com.br/6582585?utm_campaign=whatsapp&utm_medium=website&utm_content=6582585&utm_source=social-shares).
 
 O apoio é opcional e não é necessário para baixar ou jogar.
+
+
+## Galeria da Alpha 0.1
+
+*Capturas de tela do jogo em desenvolvimento, incluindo cenas de teste.*
+
+![Menu inicial](1_menu.jpg)
+
+*Um mundo inteiro, e ninguém sabe o seu nome. Ainda.*
+
+![Academia Ninja](2_academia.jpg)
+
+*Você senta na mesma sala que eles. O resto é com você.*
+
+![Exploração em Tanzaku à noite](3_tanzaku_noite.jpg)
+
+*A bandana é só o começo. Lá fora tem cidade, gente e noite.*
+
+![Chama do Dragão — combate por turnos](4_chama_do_dragao.jpg)
+
+*Chama do Dragão. Cuidado com quem está na linha.*
+
+![Combate com marionete](6_marionete.jpg)
+
+*Na Areia, você monta a sua marionete e luta com ela.*
+
+![Mochila e equipamentos](7_mochila.jpg)
+
+*Tudo tem peso. Escolha o que levar.*
