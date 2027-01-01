@@ -18,3 +18,10 @@ RPG ninja em desenvolvimento: exploração, diálogo, combate tático e progress
 2. Envie uma prévia, detalhes do funcionamento e um link HTTPS para o material.
 3. Inclua autoria, licença, formato e requisitos. Para modelos 3D, informe quantidade de polígonos, materiais e texturas, além de um arquivo GLB/glTF ou fonte editável.
 4. Aguarde análise e aprovação antes da integração. O envio de comentários não significa que a contribuição foi aceita.
+
+
+## Apoie o desenvolvimento
+
+O jogo é gratuito. Se quiser contribuir voluntariamente para ajudar a custear dois meses de Claude Max e acelerar o desenvolvimento, conheça a [vaquinha do projeto](https://www.vakinha.com.br/6582585?utm_campaign=whatsapp&utm_medium=website&utm_content=6582585&utm_source=social-shares).
+
+O apoio é opcional e não é necessário para baixar ou jogar.
